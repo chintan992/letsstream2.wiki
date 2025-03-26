@@ -16,10 +16,10 @@ Welcome to the Let's Stream V2.0 wiki! This documentation will help you understa
 
 ## Quick Links
 
-- [Live Demo](https://lets-stream-v2.netlify.app)
-- [Issue Tracker](https://github.com/yourusername/lets-stream-v2.0/issues)
-- [Project Board](https://github.com/yourusername/lets-stream-v2.0/projects)
+- [Live Demo](https://letsstream2.pages.dev)
+- [Issue Tracker](https://github.com/chintan992/letsstream2/issues)
+- [Project Board](https://github.com/chintan992/letsstream2/projects)
 
 ## About
 
-Let's Stream V2.0 is a modern streaming platform built with React, TypeScript, and Firebase. It features movies, TV shows, and sports content with PWA support, providing a comprehensive demonstration of modern web development practices.
+Let's Stream V2.0 is a modern streaming platform built with React, TypeScript, and Firebase. It features movies, TV shows, and sports content with PWA support and provides a comprehensive demonstration of modern web development practices.
